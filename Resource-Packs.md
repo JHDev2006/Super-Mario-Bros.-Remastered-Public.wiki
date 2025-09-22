@@ -60,7 +60,7 @@ JSON files are split up into 3 root keys: "properties", "variations", and "anima
 
 * "properties" is used on a global scale to modify any variable inside an entity's script, you can view which ones are there inside the source code. I ain't writing down every single variable for every single entity lol, do it yourself.
 
-* "variations" is used to define the different variations and styles used by sprites, there are many different variations to choose from, and a full list can be found [here](https://github.com/JHDev2006/Super-Mario-Bros-Remastered-Public/wiki/Variation-Keys).
+* "variations" is used to define the different variations and styles used by sprites, there are many different variations to choose from, and a full list can be found [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys).
 
 * "animations" is used to define the various animations the entity can use. The player specifically has a few extra animations, which can be optionally added into the json file, however they are purely optional, and the player will use other animations if the optional animation in question, isnt available.
 

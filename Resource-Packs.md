@@ -73,7 +73,7 @@ Changing properties of an entity is quite easy, and is done by having the variab
 ### Variations
 Defining a variation is also super simple, and can allow for MANY different ideas, you can have multiple variations nested inside each other, in any order, and have certain variations link to others of the same type.
 
-There are many variations to choose from, the full list / usage can be found [here](https://github.com/JHDev2006/Super-Mario-Bros-Remastered/wiki/Variation-Keys).
+There are many variations to choose from, the full list / usage can be found [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys).
 
 > Example - `"variations": { "Overworld": { "source": "Goomba.png", "rect": [0, 0, 32, 16] } }`
 

@@ -1,4 +1,8 @@
 Custom Characters allow you to add in extra playable characters into the game, without having the overwrite the existing playable characters.
+<div align="center">
+  <img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/89b8d9a5-55b9-406b-b5a1-fed73b15fbcc" />
+</div>
+
 
 # Overview
 Custom Characters are effectively skins of the base player, however you can still do all the same features that you can with resource packs

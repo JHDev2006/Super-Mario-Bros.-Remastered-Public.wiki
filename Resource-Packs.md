@@ -1,5 +1,8 @@
 # Overview
 Resource packs are a way of replacing or extending assets in game, to customize the games appearance, sounds, animations and values.
+<div align="center">
+  <img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/e28afd48-44be-4b8f-8466-7475d0d3d4c8" />
+</div>
 
 ## Basic Features
 

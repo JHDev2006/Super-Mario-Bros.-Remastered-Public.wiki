@@ -1,5 +1,4 @@
-Welcome to the Super Mario Bros Remastered wiki!
+## Welcome!
+Here you can find some information you need to help setup Resource Packs and Custom Characters, along with understanding the fundamental modding system the game runs on.
 
-Here you will find everything you need to help setup Resource Packs and Custom Characters.
-
-
+If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered.

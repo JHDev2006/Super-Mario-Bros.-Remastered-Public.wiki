@@ -26,6 +26,9 @@ Once you are there, you will find a file named `baserom.nes`, which the game sto
 
 Afterwards, ensure that during the ROM verification process that your ROM isn't compressed inside of a `.zip` folder or something similar, as this is what causes the corruption in the first place. After you've properly extracted it, you can then drag it onto the application and everything should work correctly from there.
 
+## My custom characters are all selecting Luigi!
+On versions 1.0.1 and below, there are only 6 available character slots that may be active at once. If you have more than 6 characters, this bug will occur. You can fix this by downloading one of the snapshots on our [Discord](https://discord.gg/fJ3BcJkQjj) or once 1.0.2 releases.
+
 ## I found a bug! Where can I report it?
 Please report all bugs and issues you find [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/issues). Please try to correctly tag your bug report as well so it is easier for us to sort through and find.
 

@@ -9,7 +9,7 @@ Used to define the various animations the entity can use. The player in specific
 
 _Example:_
 ```
-"animation_overrides": {
+"animations": {
 	"Move": {
 		"frames": [
 			[
@@ -79,12 +79,10 @@ Used to define the texture used on an entity.
 
 _Example:_
 ```
-{
-	"variations": {
-		"default": {
-			"Day": {"source": "SunglassesGoomba.png"},
-			"Night": {"source": "Night/SleepMaskGoomba.png"}
-		}
+"variations": {
+	"default": {
+		"Day": {"source": "SunglassesGoomba.png"},
+		"Night": {"source": "Night/SleepMaskGoomba.png"}
 	}
 }
 ```
@@ -100,10 +98,8 @@ All of these values work from an origin that starts at the top-left of the image
 
 _Example:_
 ```
-{
-	"variations": {
-		"default": {"source": "Plum.png", "rect": [16, 0, 16, 32]}
-	}
+"variations": {
+	"default": {"source": "Plum.png", "rect": [16, 0, 16, 32]}
 }
 ```
 ![PeachDemonstration](https://github.com/user-attachments/assets/8e62659b-cba2-4233-9230-fa5f98c4a583)

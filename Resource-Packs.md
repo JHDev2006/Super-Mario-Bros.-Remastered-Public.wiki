@@ -102,7 +102,7 @@ Once you've done that, you will then need to set up your configuration options a
 			"Wow"
 		],
 		"Config Option 3": [
-                        "On!",
+			"On!",
 			"You can make them long...",
 			"... just and they'll expand to compensate."
 		]

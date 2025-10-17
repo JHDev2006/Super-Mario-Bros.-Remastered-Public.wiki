@@ -56,6 +56,8 @@ SMB1R allows you to edit the large majority of its assets, which are found in ce
   - `ROOT/Audio/BGM/` contains background music, such as menu themes, level themes and some jingles such as the game over jingle.
   - `ROOT/Audio/SFX/` contains all sound effects, such as Mario's jump, the sound of picking up coins, and stomping on enemies.
 
+> **IMPORTANT:** It is very important to note that if you are planning to _change the font used_ in your resource pack, that you include **ALL** font files. This includes `Font.png`, `FontGA.png` and `FontJP.png`, as they're all needed for the game's `.fnt` file to load correctly. Otherwise, you will end up with bugged behavior.
+
 ## JSON Files
 
 JSON files are the way that the game stores sprite animations alongside various properties and variations based on the game state. If you are just creating simple texture replacements, these require 0 changes and can be left as they are.
@@ -86,7 +88,7 @@ Once you've done that, you will then need to set up your configuration options a
 	"options": {
 		"Config Option 1": "Foo",
 		"Config Option 2": "So",
-		"Config Option 3": "On"
+		"Config Option 3": "On!"
 	},
 	"value_keys": {
 		"Config Option 1": [
@@ -100,6 +102,7 @@ Once you've done that, you will then need to set up your configuration options a
 			"Wow"
 		],
 		"Config Option 3": [
+                        "On!",
 			"You can make them long...",
 			"... just and they'll expand to compensate."
 		]

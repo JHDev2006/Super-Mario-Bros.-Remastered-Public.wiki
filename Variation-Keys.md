@@ -90,7 +90,7 @@ These are keys focused around specific objects which are determined by player ch
 
 ### Character
 Chooses a key, based on the current character being used (Supports Custom Characters)
-- Default Value - `"Character:Mario"`
+- Default Value - `"Character:Mario"` (Snapshot only - `"Character:default"`)
 
 - Possible Values - `"Character:Mario"`, `"Character:Luigi"`, `"Character:Toad"`, `"Character:Toadette"` + (The folder name of any custom characters installed.)
 

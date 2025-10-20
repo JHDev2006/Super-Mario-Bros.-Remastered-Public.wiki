@@ -22,6 +22,7 @@ First, go to the application data folder for Super Mario Bros. Remastered. The e
 - Mac: `~/Library/Application Support/SMB1R`
 - Linux: `~/SMB1R`
 > If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
+
 Once you are there, you will find a file named `baserom.nes`, which the game stores during the verification process. Delete that file.
 
 Afterwards, ensure that during the ROM verification process that your ROM isn't compressed inside of a `.zip` folder or something similar, as this is what causes the corruption in the first place. After you've properly extracted it, you can then drag it onto the application and everything should work correctly from there.

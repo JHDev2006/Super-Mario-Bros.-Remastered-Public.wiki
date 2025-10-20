@@ -57,7 +57,7 @@ Chooses a key, based on the current game mode (Story mode, Challenge Mode, You V
 Chooses a key, based on the current number of the world sequentially. (Worlds A-D are treated numerically, as well, starting with World A using `World10`, World B using `World11`, and so forth.)
 - Default Value - `"World1"`
 
-- Possible Values - `"World1"` all the way up to `"World13"`, along with `World-1` for SMB1
+- Possible Values - `"World1"` all the way up to `"World13"`, along with `"World-1"` for SMB1
 
 - Example - `"variations": {"World1": {"source": "GoombaButForWorld1.png"}, "World2": {"source": "GoombaButForWorld2.png"}}`
 

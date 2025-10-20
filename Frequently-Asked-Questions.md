@@ -17,7 +17,7 @@ You can find snapshots for future versions on the [Discord](https://discord.gg/f
 If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered.
 
 ## My sprites are all corrupted, how do I fix it?
-First, goto the application data folder for Super Mario Bros. Remastered. The exact location will vary depending on your operating system. On Linux or macOS, the `~` in the path refers to the home directory.
+First, go to the application data folder for Super Mario Bros. Remastered. The exact location will vary depending on your operating system. On Linux or macOS, the `~` in the path refers to the home directory.
 - Windows: `%APPDATA%\SMB1R`
 - Mac: `~/Library/Application Support/SMB1R`
 - Linux: `~/SMB1R`

@@ -40,6 +40,11 @@ This example is being used in the context of the player, and adds an animation f
 
 > **IMPORTANT:** The `animations` root key can only modify _defined animations_ when used through the `variations` root key. If you want to inject new animations, use `animation_overrides` instead.
 
+### `animation_overrides` (Snapshot only)
+Used to add animations directly to an entity. While similar to `animations`, `animation_overrides` allows for injecting new animations into an animation array rather than attempting to overwrite existing animation data. This key in particular is far more useful when used in conjunction with `variations`, as they can allow you to add new animations that would otherwise not exist in other variations.
+
+This key otherwise works identically to `animations`, and examples of how to use it can be found [[there|JSON Format#animations]].
+
 ### `properties`
 Used on a global scale to modify any variable inside an entity's script, such as an enemy's capability to turn its sprite based on its direction, and even gameplay modifiers like the game's current state.
 
@@ -67,7 +72,7 @@ _Example:_
 ```
 This example is being used in the context of the Goomba, and will use different sections of the Goomba's spritesheet depending on if the player is in an Overworld, Underground or Castle level.
 
-Variation keys are incredibly flexible, so much so that you can also use them to *apply changes to root keys* like `animations` and `properties` through their usage! There are many different variations to choose from, and a full list can be found on the page for [[Variation Keys]].
+Variation keys are incredibly flexible, so much so that you can also use them to *apply changes to root keys inside of it* like `animations` and `properties` through their usage! There are many different variations to choose from, and a full list can be found on the page for [[Variation Keys]].
 
 > **IMPORTANT:** All JSON files _REQUIRE_ a `variations` root key, otherwise the game will not know where to look for its target asset and most likely crash.
 
@@ -105,8 +110,3 @@ _Example:_
 ![PeachDemonstration](https://github.com/user-attachments/assets/8e62659b-cba2-4233-9230-fa5f98c4a583)
 
 This example is being used in the context of Peach, and uses a specific slice of a 32x32 Peach spritesheet, defined here as a 16x32 slice offset by 16 pixels to the right.
-
-### `animation_overrides` (Snapshot only)
-Used to add animations directly to an entity. While similar to `animations`, `animation_overrides` allows for injecting new animations into an animation array rather than attempting to overwrite existing animation data. This key in particular is far more useful when used in conjunction with `variations`, as they can allow you to add new animations that would otherwise not exist in other variations.
-
-This key otherwise works identically to `animations`, and examples of how to use it can be found [[there|JSON Format#animations]].

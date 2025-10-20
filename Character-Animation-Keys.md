@@ -1,8 +1,8 @@
 # Overview
 This is a full list of every animation key which a character can use. If you would like to learn more about implementing these animation keys, please read up on the [[JSON Format]] which is used to implement these animations.
 
-## Required Animations
-These animations are required to create a character without bugged animation behavior, and have no fallbacks. It is _HIGHLY_ recommended that your character has these animations, at the bare minimum.
+## Important Animations
+These animations are usually required to create a character without bugged animation behavior, and have no fallbacks. It is _HIGHLY_ recommended that your character has these animations, at the bare minimum.
 
 ### Idle
 Plays when the character is standing still on the ground.

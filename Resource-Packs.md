@@ -27,7 +27,7 @@ If you followed these steps correctly, you should have successfully installed a 
 # File Structure
 Resource packs are structured exactly the same as the `Assets` folder in the root folder of the source code. As such, you can simply use the source code's [Assets folder](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/tree/main/Assets) as reference for where files need to be.
 
-Alternatively (and far more conveniently,) the game includes a built-in button to automatically generate a base for a resource pack, which generates a basic skeleton for your resource pack, including all of the in-game assets that can be edited in a folder titled `BaseAssets`, which should look like this:
+Alternatively (and far more conveniently,) the game includes a built-in button to automatically generate a base for a resource pack, which generates a basic skeleton for your resource pack in a folder named, including all of the in-game assets that can be edited in a folder titled `new_pack`.
 
 Below is a full list describing the file structure of a typical resource pack.
 

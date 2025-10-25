@@ -25,7 +25,7 @@ In order to install typical resource packs, do the following:
 If you followed these steps correctly, you should have successfully installed a resource pack! It can then be enabled by entering the Options menu, and searching for the Resource Packs sub-category where it can be toggled (and configurated by pressing **Right** over the pack, if applicable.)
 ***
 # File Structure
-Resource packs are structured exactly the same as the `Assets` folder in the root folder of the source code. As such, you can simply use the source code's `Assets` folder as reference for where files need to be.
+Resource packs are structured exactly the same as the `Assets` folder in the root folder of the source code. As such, you can simply use the source code's [Assets folder](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/tree/main/Assets) as reference for where files need to be.
 
 Alternatively (and far more conveniently,) the game includes a built-in button to automatically generate a base for a resource pack, which generates a basic skeleton for your resource pack, including all of the in-game assets that can be edited in a folder titled `BaseAssets`, which should look like this:
 

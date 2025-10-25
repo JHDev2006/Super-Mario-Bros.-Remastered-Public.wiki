@@ -61,11 +61,11 @@ A fallback animation simply determine what animation will play in its place if t
 Plays when the character is looking upwards by holding **Up**.
 > Fallback: None. If not present, pressing Up will have no effect, and this behavior will be ignored.
 
-### Bump (Snapshot only)
+### Bump
 Plays when the character bumps their head on a block.
 > Fallback: None. If not present, the player will not play any animation upon hitting a block with their head.
 
-### CrouchMove (Snapshot only)
+### CrouchMove
 Plays when the character is crouched and currently moving/sliding.
 > Fallback: `Crouch`.
 
@@ -73,11 +73,11 @@ Plays when the character is crouched and currently moving/sliding.
 Plays when the character is crouched whilst airborne and descending.
 > Fallback: `Crouch`.
 
-### CrouchJump (Snapshot only)
+### CrouchJump
 Plays when the character is crouched whilst airborne and rising.
 > Fallback: `Crouch`.
 
-### CrouchBump (Snapshot only)
+### CrouchBump
 Plays when the character is crouched after bumping their head against a block.
 > Fallback: `Bump`.
 
@@ -97,7 +97,7 @@ Plays when the character is airborne and descending.
 Plays when the character is airborne and descending, specifically from a jump.
 > Fallback: `Jump`.
 
-### JumpBump (Snapshot only)
+### JumpBump
 Plays when the character bumps their head on a block after a jump.
 > Fallback: `Bump`.
 
@@ -109,7 +109,7 @@ Plays when the character is sliding down the flagpole.
 Plays when the character is defeated, but before they start moving and fall down.
 > Fallback: `Die`.
 
-### Kick (Snapshot only)
+### Kick
 Plays when a character kicks any sort of object, most notably shells and bob-ombs.
 > Fallback: None. If not present, the character will not perform the animation whatsoever.
 
@@ -121,11 +121,11 @@ Plays when the character is entering a Pipe from above or below.
 Plays when the character is entering a Pipe from the side.
 > Fallback: `Move`.
 
-### PoseDoor (Snapshot only)
+### PoseDoor
 Plays when the character is in front of the end-of-level castle. Upon reaching the door, the character will freeze in place and let their animation play out in full before continuing to walk into the castle.
 > Fallback: None. If not present, the character will not freeze in front of the castle to perform any animation, and simply walk in like normal.
 
-### IdleAttack (Snapshot only)
+### IdleAttack
 Plays when the character is attacking while standing still.
 > Fallback: `Attack`.
 
@@ -133,11 +133,11 @@ Plays when the character is attacking while standing still.
 Plays when the character is attacking while moving at all.
 > Fallback: `IdleAttack`.
 
-### WalkAttack (Snapshot only)
+### WalkAttack
 Plays when the character is attacking while walking.
 > Fallback: `MoveAttack`.
 
-### RunAttack (Snapshot only)
+### RunAttack
 Plays when the character is attacking while running.
 > Fallback: `MoveAttack`.
 
@@ -145,11 +145,11 @@ Plays when the character is attacking while running.
 Plays when the character is attacking while crouched.
 > Fallback: `IdleAttack`.
 
-### SkidAttack (Snapshot only)
+### SkidAttack
 Plays when the character is attacking while skidding.
 > Fallback: `MoveAttack`.
 
-### FlyAttack (Snapshot only)
+### FlyAttack
 Plays when the character is flying with the Wing power-up.
 > Fallback: `SwimAttack`.
 
@@ -177,46 +177,54 @@ Plays when a character bumps their head on a block from a jump that had enough s
 Plays when the character is idle and grounded in swimmable water.
 > Fallback: `Idle`.
 
-### WaterCrouch (Snapshot only)
+### WaterCrouch
 Plays when a character crouches on the ground while underwater.
 > Fallback: `Crouch`
+
+### WaterCrouchMove
+Plays when a character is moving while crouched on the ground while underwater.
+> Fallback: `CrouchMove`
 
 ### WaterMove
 Plays when the character is moving and grounded in swimmable water.
 > Fallback: `Move`.
 
-### WaterLookUp (Snapshot only)
+### WaterLookUp
 Plays when a character looks up while underwater.
 > Fallback: `LookUp`
 
-### SwimBump (Snapshot only)
+### SwimBump
 Plays when the character bumps their head while in swimmable water.
 > Fallback: `Bump`.
 
-### WingIdle (Snapshot only)
+### WingIdle
 Plays when a character is idle with the Wing powerup.
 > Fallback: `WaterIdle`
 
-### WingCrouch (Snapshot only)
+### WingCrouch
 Plays when a character crouches on the ground with the Wing powerup.
 > Fallback: `WaterCrouch`
 
-### WingMove (Snapshot only)
+### WingCrouchMove
+Plays when a character is moving while crouched on the ground with the Wing powerup.
+> Fallback: `WaterCrouchMove`
+
+### WingMove
 Plays when the character is moving and grounded with the Wing power-up.
 > Fallback: `Idle`.
 
-### WingLookUp (Snapshot only)
+### WingLookUp
 Plays when a character looks up with the Wing powerup.
 > Fallback: `WaterLookUp`
 
-### FlyIdle (Snapshot only)
+### FlyIdle
 Plays when the character has the Wing power-up and isn't grounded, but isn't performing any particular actions.
 > Fallback: `SwimIdle`.
 
-### FlyUp (Snapshot only)
+### FlyUp
 Plays when the character has the Wing power-up and rising from pressing **Jump**.
 > Fallback: `SwimUp`.
 
-### FlyBump (Snapshot only)
+### FlyBump
 Plays when the character bumps their head while they have the Wing power-up.
 > Fallback: `SwimUp`.

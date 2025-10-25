@@ -40,7 +40,7 @@ This example is being used in the context of the player, and adds an animation f
 
 > **IMPORTANT:** The `animations` root key can only modify _defined animations_ when used through the `variations` root key. If you want to inject new animations, use `animation_overrides` instead.
 
-### `animation_overrides` (Snapshot only)
+### `animation_overrides`
 Used to add animations directly to an entity. While similar to `animations`, `animation_overrides` allows for injecting new animations into an animation array rather than attempting to overwrite existing animation data. This key in particular is far more useful when used in conjunction with `variations`, as they can allow you to add new animations that would otherwise not exist in other variations.
 
 This key otherwise works identically to `animations`, and examples of how to use it can be found [[there|JSON Format#animations]].

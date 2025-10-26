@@ -37,8 +37,12 @@ Download this [template](https://github.com/user-attachments/files/22311811/Cust
 Each of these files are important. Some are self-explanatory, such as `Small.png`, `Big.png` and `Fire.png`, which are the sprites your character can use in each respective power state. These get applied by their respective JSON files of the same name. (i.e. `Small.json`) Others are a bit more complex in how they function. Below is a quick explanation for the more confusing files:
 
 - `CharacterColour.png` is a 1x1px file which contains a single color, which is color picked for the spotlight when hovering over your character in the character selection menu.
-- `ColourPalette.png` is a 3x3px file which is used when _Transform Style_ and _Rainbow Effect_ are set to **Classic**. This is used when applying the shader which changes your character's color palette when picking up power-ups like a Fire Flower or Starman, or when powering down from a Fire power state. Below is a graphic created by Calico Stonewolf to better explain it in detail.
-<img width="698" height="530" alt="image" src="https://github.com/user-attachments/assets/00e55d26-ada0-4bea-b741-58805f91d87b" />
+- `ColourPalette.png` is a 3x3px file which is used when _Transform Style_ and _Rainbow Effect_ are set to **Classic**. This is used when applying the shader which changes your character's color palette when picking up power-ups like a Fire Flower or Starman, or when powering down from a Fire power state. Below is a graphic which explains it in better detail.
+<div align="center">
+  <img width="698" height="530" alt="image" src="https://github.com/user-attachments/assets/00e55d26-ada0-4bea-b741-58805f91d87b" />
+  <br/>
+  <figcaption><i>Credits to <b>Calico Stonewolf</b> for the graphic, and <b>Mitsame</b> for the custom sprites used.</i></figcaption>
+</div>
 
 ## JSON Files
 Along with the texture files for creating your character, there are also several JSON files included which are meant to be paired with your character. If you are just creating a simple texture replacement, these require 0 changes and can be left as they are.

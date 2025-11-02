@@ -15,7 +15,7 @@ These keys are all focused around the level the player is in.
 Chooses a key, based on the current level theme (Overworld, Underground, Desert, etc)
 - Default Value - `"default"`
 
-- Possible Values - `"default"`, `"Overworld"`, `"Underground"`, `"Desert"`, `"Snow"`, `"Jungle"`, `"Beach"`, `"Garden"`, `"Mountain"`, `"Skyland"`, `"Autumn"`, `"Pipeland"`, `"Space"`, `"Underwater"`, `"Volcano"`, `"Castle"`, `"CastleWater"`, `"Airship"`, `"Bonus"`
+- Possible Values - `"default"`, `"Overworld"`, `"Underground"`, `"Desert"`, `"Snow"`, `"Jungle"`, `"Beach"`, `"Garden"`, `"Mountain"`, `"Skyland"`, `"Autumn"`, `"Pipeland"`, `"Space"`, `"Underwater"`, `"Volcano"`, `"GhostHouse"`, `"Castle"`, `"CastleWater"`, `"Airship"`, `"Bonus"`
 
 - Example - `"variations": {"Overworld": {"source": "Goomba.png"}, "Underwater": {"source": "SnorkelGoomba.png"}}`
 

@@ -21,7 +21,9 @@ If you would like to install Custom Characters or Resource Packs and don't know 
 
 ***
 ## My sprites are all corrupted, how do I fix it?
-First, go to the application data folder for Super Mario Bros. Remastered. The exact location will vary depending on your operating system. On Linux or macOS, the `~` in the path refers to the home directory.
+You can re-verify your SMB1 ROM by going into settings, scrolling over to the "Data" section, and selecting **Re-verify ROM**. This will bring up the ROM verification screen once more, and allow you to re-do the ROM verification process.
+
+Alternatively, you can go to the application data folder for Super Mario Bros. Remastered and remove the ROM file manually. The exact location will vary depending on your operating system. On Linux or macOS, the `~` in the path refers to the home directory.
 - Windows: `%APPDATA%\SMB1R`
 - Mac: `~/Library/Application Support/SMB1R`
 - Linux: `~/SMB1R`
@@ -29,7 +31,7 @@ First, go to the application data folder for Super Mario Bros. Remastered. The e
 
 Once you are there, you will find a file named `baserom.nes`, which the game stores during the verification process. Delete that file.
 
-Afterwards, ensure that during the ROM verification process that your ROM isn't compressed inside of a `.zip` folder or something similar, as this is what causes the corruption in the first place. After you've properly extracted it, you can then drag it onto the application and everything should work correctly from there.
+Afterwards, ensure that during the ROM verification process that your ROM isn't compressed inside of a `.zip` folder or something similar, as this is what causes the corruption in the first place. Your ROM file must be either a **USA/JP** (sometimes referred to as "World") or **EU** SMB1 ROM. After you've properly extracted it, you can then drag it onto the application and everything should work correctly from there.
 ***
 ## My custom characters are all selecting Luigi/Toad!
 On versions 1.0.1 and below, there are only 6 available character slots that may be active at once. If you have more than 6 characters, this bug will occur. Versions 1.0.2 and above have fixed this issue.

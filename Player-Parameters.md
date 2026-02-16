@@ -379,8 +379,8 @@ Determines how long a Hammer will last for, measured in seconds.
 Determines what projectile scene is used. Scenes are called through "res://" and their file path in the game's code itself.  
 Leaving this blank disables firing projectiles.  
 - Default Value - `""`
-  - `Fire` → `res://Scenes/Prefabs/Entities/Items/Fireball`
-  - `Superball` → `res://Scenes/Prefabs/Entities/Items/SuperballProjectile`
+  - `Fire` → `"res://Scenes/Prefabs/Entities/Items/Fireball"`
+  - `Superball` → `"res://Scenes/Prefabs/Entities/Items/SuperballProjectile"`
 
 ### PROJ_PARTICLE
 Determines what particle scene is used, starting from `res://Scenes/Prefabs/`.  

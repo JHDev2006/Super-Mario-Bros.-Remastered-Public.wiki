@@ -44,6 +44,8 @@ Each of these files are important. Some are self-explanatory, such as `Small.png
   <figcaption><i>Credits to <b>Calico Stonewolf</b> for the graphic, and <b>Mitsame</b> for the custom sprites used.</i></figcaption>
 </div>
 
+> **NOTE:** As of SMB1R 1.1, the vertical limit to the invincibility color palette has been fixed and can be extended infinitely the same way as it can be horizontally.
+
 ## JSON Files
 Along with the texture files for creating your character, there are also several JSON files included which are meant to be paired with your character. If you are just creating a simple texture replacement, these require 0 changes and can be left as they are.
 

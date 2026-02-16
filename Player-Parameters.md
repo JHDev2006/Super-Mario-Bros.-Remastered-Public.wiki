@@ -376,7 +376,7 @@ Determines how long a Hammer will last for, measured in seconds.
 ## Projectile Setup
 
 ### PROJ_TYPE
-Determines what projectile scene is used, starting from `res://Scenes/Prefabs/`.  
+Determines what projectile scene is used. Scenes are called through "res://" and their file path in the game's code itself.  
 Leaving this blank disables firing projectiles.  
 - Default Value - `""`
   - `Fire` → `res://Scenes/Prefabs/Entities/Items/Fireball`

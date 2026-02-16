@@ -52,9 +52,9 @@ Along with the texture files for creating your character, there are also several
 These JSON files affect much larger aspects of your characters. They can allow you to:
 - Edit or add in animations to give your character more expressive movement.
 - Replace specific sound effects to give your character additional flair.
-- Tweak physics values to adjust how your character feels to play.
+- Tweak physics based and cosmetic parameters to adjust how your character looks and feels to play.
 
-To learn about how to edit these files, check the page on the [JSON Format](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/JSON-Format).
+To learn about how to edit these files, check the page on the [JSON Format](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/JSON-Format). If you'd like to learn what each player parameter does, check the page on [Player Parameters](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Player-Parameters).
 
 > **NOTE:** It is _highly_ recommended that you have a basic understanding of the JSON format. If you'd like to learn about JSON files and how they work, we recommend [this guide](https://www.w3schools.com/js/js_json.asp). This page will cover some basics, but it will only serve to give you basic examples of what to do. It is also recommended you check the list of [[variation keys|Variation Keys]] which you can use, which will give you a better idea of what you can do to modify your character based on the states available.
 

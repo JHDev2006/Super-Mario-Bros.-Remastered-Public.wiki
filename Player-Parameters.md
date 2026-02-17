@@ -382,12 +382,24 @@ Leaving this blank disables firing projectiles.
   - `Fire` → `"res://Scenes/Prefabs/Entities/Items/Fireball"`
   - `Superball` → `"res://Scenes/Prefabs/Entities/Items/SuperballProjectile"`
 
+> Valid Projectiles:
+> - Fireball (`"res://Scenes/Prefabs/Entities/Items/Fireball"`)
+> - Superball (`"res://Scenes/Prefabs/Entities/Items/SuperballProjectile"`)
+> - Bowser Flame (`res://Scenes/Prefabs/Entities/Enemies/BowserFlame`)
+> - Hammer (`res://Scenes/Prefabs/Entities/Items/Hammer`)
+> - Wrench (`res://Scenes/Prefabs/Entities/Objects/WrenchProjectile`)
+> - Explosion (`"res://Scenes/Prefabs/Entities/Explosion"`)
+>
+> **NOTE:** Any scene which extends the "Projectile" class in the code can be affected by all projectile modifiers. Others will instead only maintain basic parameters like initial velocity, but will otherwise behave as they normally would.
+
 ### PROJ_PARTICLE
 Determines what particle scene is used, starting from `res://Scenes/Prefabs/`.  
 Leaving this blank disables displaying particles.  
 - Default Value - `""`
   - `Fire` → `res://Scenes/Prefabs/Particles/FireballExplosion`
   - `Superball` → `res://Scenes/Prefabs/Particles/SmokeParticle`
+
+> Valid Particles can be found in "[res://Scenes/Prefabs/Particles](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/tree/1.1/Scenes/Prefabs/Particles)".
 
 ### PROJ_PARTICLE_ON_CONTACT
 Defines if the particle will play when making contact without being destroyed.  

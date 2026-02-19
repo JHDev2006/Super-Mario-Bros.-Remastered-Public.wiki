@@ -13,11 +13,11 @@ To re-iterate, the SMB1R team **does not support piracy**. Our project requires 
 
 ***
 ## Where can I find the snapshot builds for SMB1R?
-You can find snapshots for future versions on the [Discord](https://discord.gg/fJ3BcJkQjj) under #snapshot-builds in the SMB1R category.
+You can find snapshots for future versions on the [Discord](https://discord.gg/fVddh5bAug) under #snapshot-builds in the SMB1R category or the Releases section of the GitHub under the "Pre-Release" label.
 
 ***
 ## Where can I find mods for SMB1R?
-If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered.
+If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered, Alternatively you can visit the game's [Discord](https://discord.gg/fVddh5bAug) and visit the [Resource Packs](https://discord.com/channels/1331330157667160064/1387846341610442822) and [Custom Characters](https://discord.com/channels/1331330157667160064/1404527469481951344) channels.
 
 ***
 ## My sprites are all corrupted, how do I fix it?
@@ -46,19 +46,15 @@ Currently, we are not accepting any new translation work for languages not suppo
 
 ***
 ## Will VS. Super Mario Bros. be added in the future?
-Maybe, but don't count on it any time soon.
+Yes, It will be included in the next major update (1.2) with unique gimmicks similar to All Night Nippon.
 
 ***
 ## Is SMB1R available on iOS/Android/other mobile devices?
 If you can figure out how to get it on there, sure. However, we do not natively support it as SMB1R is developed purely as a PC game.
 
 ***
-## Why are the physics inaccurate/will you implement classic physics?
-No. There are several reasons for this, but the main reason is that the classic physics would require a massive re-write of the physics handling code for the player and would most likely make several levels shared under LSS to become impossible to complete due to the changes it would bring. It'd end up being more work than it's worth, and would not 
-
-***
 ## Why does this game have the Star of David in All Night Nippon Super Mario Bros.?
 That is a [Hiranya](https://www.mariowiki.com/Hiranya), a symbol popularized by a Japanese radio show which preceded _All Night Nippon_ on the same station is was hosted on, and has no connection to the Star of David.
 
 ***
-If you have any additional questions that were not answered here, please reach out to us on our [Discord](https://discord.gg/fJ3BcJkQjj) for assistance and we will try to answer to the best of our abilities when we're available.
+If you have any additional questions that were not answered here, please reach out to us on our [Discord](https://discord.gg/fVddh5bAug) for assistance and we will try to answer to the best of our abilities when we're available.

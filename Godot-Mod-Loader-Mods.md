@@ -141,7 +141,7 @@ You can overwrite `scenes` and `resources` even if the Mod Tool says no, but it'
 <div align="center">
   <img alt="SMB1R Screenshot" src="https://github.com/user-attachments/assets/51cc0a41-bd12-4c5b-9b42-33358bf88db9"/>
   <br/>
-  <figcaption><i>How it should appear in the "mod_main.gd" script.</i></figcaption>
+  <figcaption><i>How it should appear in the "overwrites.gd" script.</i></figcaption>
 </div>
 
 

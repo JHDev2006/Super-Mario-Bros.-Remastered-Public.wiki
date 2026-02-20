@@ -19,6 +19,9 @@ The size of the players collision box, and hitbox, while crouching. Measured in 
 - Default Value -  
   - `Big` → `[8, 14]`  
   - `Small` → `[8, 12]`
+- Classic Default Value -
+  - `Big` → `[8, 14]`  
+  - `Small` → `[8, 14]`
 
 ### CAN_AIR_TURN
 Allows the players sprite to turn around, while in mid-air.

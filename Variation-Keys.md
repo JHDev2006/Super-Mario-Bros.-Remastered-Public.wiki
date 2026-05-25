@@ -123,3 +123,9 @@ Chooses one of the defined keys listed in an array at random.
 - Example - `"variations": {"choices": [ { "source": "Goomba1.png" }, { "source": "Goomba2.png" } ]`
 
 - Allows links - `false`
+
+## Metadata (26w21a+ exclusive)
+Metadata is a way for me to embed extra values / variations to certain entities, to allow for extra variations, it works similarly to defining a config variations, where it starts a key with `"Metadata:(METADATA VALUE NAME)"`, and then has extra keys for the values it can be.
+- Example - `"variations": {"Metadata:BlockType": {"Default": {"source": "EmptyBlock.png"}, "Question": {"source": "EmptyQuestionBlock.png"}}`
+
+Theres a few metadata variations already, but ill post them in another page.

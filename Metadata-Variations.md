@@ -16,9 +16,9 @@ used by hammers to determine who threw it
 - Possible Values - `"HammerBro"`, `"Bowser"`
 - Allows Links - `true`
 
-# IsBro (Bowser Flames, Hammers)
+# IsBowserBro (Bowser Flames, Hammers)
 used by the projectiles thrown by bowser, to determine if its Bowser's Brother, or not.
-- Value Name - `"Metadata:IsBro"`
+- Value Name - `"Metadata:IsBowserBro"`
 - Default Value - `"false"`
 - Possible Values - `"true"`, `"false"` (**STRINGS** NOT BOOLEANS!!!!)
 

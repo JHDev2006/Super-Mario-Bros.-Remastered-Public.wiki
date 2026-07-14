@@ -87,7 +87,8 @@ Sets the visual liquid layer used in the level
 ## Level Metadata
 Level Metadata allows you to add extra information to the current level, to allow it be used as variations in other .json files. For example, this can be used to cleanly create unique backgrounds for specific levels, without having to use a combination of World, Campaign and Level variations.
 
-More information about this can be found here.
+More information about this can be found [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Metadata-Variations#level-metadata).
 
 - Key Name: `"metadata"`
 - Usage: `"metadata": {"RandomValueName": "Value"}`
+- Example: `"metadata": {"BGType": "Waterfall"}`

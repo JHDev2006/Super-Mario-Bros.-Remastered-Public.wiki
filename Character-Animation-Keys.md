@@ -1,6 +1,27 @@
 # Overview
 This is a full list of every animation key which a character can use. If you would like to learn more about implementing these animation keys, please read up on the [[JSON Format]] which is used to implement these animations.
 
+# Contexts
+Contexts are an important system which is used to add extra variations to the existing animations, based on the current context.
+These are added as a prefix to the desired animations name, if you dont want to add a context, just use the base animations name
+
+## Example
+`"Idle"` = no context, generic, use when theres no matching context.
+
+`"WaterIdle"` = Idle, when specifically in water.
+
+## List of Contexts
+
+### `"Star"`
+Used when the player is invincible, from a StarMan
+
+### `"Water"`
+Used when the player is underwater
+
+### `"Wing"`
+Used when the player has the wing powerup
+
+## Animations
 ## Important Animations
 These animations are usually required to create a character without bugged animation behavior, and have no fallbacks. It is _HIGHLY_ recommended that your character has these animations, at the bare minimum.
 
@@ -56,6 +77,10 @@ Plays when the character is in swimmable water and rising from pressing **Jump**
 Aside from the basic animations which most characters have, there are several optional animations which can be added as well. Below is a list of every animation key for the player character, and what situations it appears in, along with its fallback.
 
 A fallback animation simply determine what animation will play in its place if the animation it is trying to use is not defined. If the fallback isn't present, then it'll use its fallback if possible.
+
+### Jog
+Used as an inbetween, between Walking and Running, while holding the run button
+> Fallback: `Walk`
 
 ### LookUp
 Plays when the character is looking upwards by holding **Up**.
@@ -228,3 +253,21 @@ Plays when the character has the Wing power-up and rising from pressing **Jump**
 ### FlyBump
 Plays when the character bumps their head while they have the Wing power-up.
 > Fallback: `SwimUp`.
+
+### LevelTransition
+Used in the level transition screen (Only Applies to the Small sprite)
+> Fallback: `Idle`
+
+### Stunned
+Used when stunned by Bowser Jr.'s stomp attack
+> Fallback: `Idle`
+
+### FlingJump
+Used when the player is launched via the Flinger gizmo
+> Fallback: `Jump`
+
+### Shrink
+Used when the player takes damage, and shrinks
+> Fallback: `Grow`
+
+

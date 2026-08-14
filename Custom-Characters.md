@@ -18,7 +18,7 @@ In order to install typical custom characters, do the following:
 - Go to the application data folder for Super Mario Bros. Remastered. The exact location will vary depending on your operating system. On Linux or macOS, the `~` in the path refers to the home directory.
   - Windows: `%APPDATA%\SMB1R`
   - Mac: `~/Library/Application Support/SMB1R`
-  - Linux: `~/SMB1R`
+  - Linux: `~/.local/share/SMB1R`
   > If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
 - Place the folder you extracted into your `custom_characters` folder.
 

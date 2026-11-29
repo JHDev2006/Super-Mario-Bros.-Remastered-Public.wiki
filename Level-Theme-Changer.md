@@ -1,5 +1,5 @@
 # Intro
-As part of 1.1, resource packs have access to a feature called the "Theme Changer", which allows you to edit and set various properties retaining to the current level. These can be defined via the existing variation system, as seen [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys), these properties will also affect any other variation for that current level, once set.
+The `Theme Changer` allows you to edit and set various properties retaining to the current level. These can be defined via the existing variation system, as seen [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys), these properties will also affect any other variation for that current level, once set.
 
 # Usage
 
@@ -38,17 +38,28 @@ The properties of a level that can be modified by the Theme Changer are:
 ## Themes
 
 ### Theme
-Sets the current theme for the level
+Sets the current theme for the level, Can be any value.
 - Key Name: `"theme"`
 
 - Intended Values - `"Overworld"`, `"Underground"`, `"Desert"`, `"Snow"`, `"Jungle"`, `"Beach"`, `"Garden"`, `"Mountain"`, `"Skyland"`, `"Autumn"`, `"Pipeland"`, `"Space"`, `"Underwater"`, `"Volcano"`, `"GhostHouse"`, `"Castle"`, `"CastleWater"`, `"Airship"`, `"Bonus"`
 
 ### Time
-Sets the current time of day for the level
+Sets the current time of day for the level, Can be any value.
 - Key Name: `"time"`
 
 - Intended Values - `"Day"`, `"Night"`
 
+- Example of a custom time using a custom theme:
+
+```
+"variations": {
+    "SMB1": {
+        "World6": {
+            "Level4": {"theme": "CustomArea", "time": "CustomCloudy"}
+        }
+    }
+}
+```
 ## Music
 
 ### Music

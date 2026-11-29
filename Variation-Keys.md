@@ -124,6 +124,12 @@ Chooses one of the defined keys listed in an array at random.
 
 - Allows links - `false`
 
+### Sequence
+Goes through the defined keys listed in a linear sequence.
+- Example - `"sequence": [{"source": "CoolGoomba.png"}, {"source": "NotCoolGoomba.png"}]`
+
+- Allows links - `false`
+
 ## Metadata
 Metadata is a way for me to embed extra values / variations to certain entities, to allow for extra variations, it works similarly to defining a config variations, where it starts a key with `"Metadata:(METADATA VALUE NAME)"`, and then has extra keys for the values it can be.
 - Example - `"variations": {"Metadata:BlockType": {"Default": {"source": "EmptyBlock.png"}, "Question": {"source": "EmptyQuestionBlock.png"}}`

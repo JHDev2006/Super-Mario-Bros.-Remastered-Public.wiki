@@ -1,7 +1,5 @@
 # Player Parameters
 
-> NOTE THESE ONLY APPLY TO THOSE USING THE 1.1 SNAPSHOTS, OR BY USING THE 1.1 BRANCH
-
 These are all the parameters used for the player! Every single one, is customizable by adding it into the characters `CharacterInfo.json` file. Note that values may vary depending on the `Physics Style` setting, so any differing values between the two physics styles, are shown, otherwise, they're identical.
 
 # Physics Parameters

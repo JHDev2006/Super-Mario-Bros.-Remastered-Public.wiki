@@ -90,9 +90,9 @@ These are keys focused around specific objects which are determined by player ch
 
 ### Character
 Chooses a key, based on the current character being used (Supports Custom Characters)
-- Default Value - `"Character:Mario"` (Snapshot only - `"Character:default"`)
+- Default Value - `"Character:default"`
 
-- Possible Values - `"Character:Mario"`, `"Character:Luigi"`, `"Character:Toad"`, `"Character:Toadette"` + (The folder name of any custom characters installed.)
+- Possible Values - `"Character:Mario"`, `"Character:Luigi"`, `"Character:Toad"`, `"Character:Toadette"` + (The folder name of any custom characters installed., example: `"Character:CoolCharacter"`)
 
 - Example - `"variations": {"Character:Mario": {"source": "Goomba.png"}, "Character:Luigi": {"source": "GoombaButForLuigi.png"}}`
 
@@ -119,12 +119,12 @@ Reads the configuration used by a resource pack to determine what to choose. (Al
 
 ### Random
 Chooses one of the defined keys listed in an array at random.
-> **IMPORTANT:** Each value must be defined in a `choices` array.
+> **IMPORTANT:** Each value must be defined in a `choices` array, These will only be randomized once per level load.
 - Example - `"variations": {"choices": [ { "source": "Goomba1.png" }, { "source": "Goomba2.png" } ]`
 
 - Allows links - `false`
 
-## Metadata (26w21a+ exclusive)
+## Metadata
 Metadata is a way for me to embed extra values / variations to certain entities, to allow for extra variations, it works similarly to defining a config variations, where it starts a key with `"Metadata:(METADATA VALUE NAME)"`, and then has extra keys for the values it can be.
 - Example - `"variations": {"Metadata:BlockType": {"Default": {"source": "EmptyBlock.png"}, "Question": {"source": "EmptyQuestionBlock.png"}}`
 

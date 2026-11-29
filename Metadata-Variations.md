@@ -44,6 +44,13 @@ used for lakitu, to determine what item he's throwing.
 - Default Value - `"Spiny"`
 - Possible Values - Whatever the entity scene path is, without the path / file extention (`res://Scenes/Prefabs/Entities/Enemies/Spiny.tscn` = "Spiny")
 
+### WingType (Wing Sprites)
+used by koopas to determine who currently has wings
+- Value Name - `"Metadata:WingType"`
+- Default Value - `"Default"`
+- Possible Values - `"GreenKoopa"`, `"GreenKoopaHori"`, `"RedKoopa"`
+- Allows Links - `true`
+
 # Level Metadata
 As mentioned [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Level-Theme-Changer#level-metadata), level metadata is unique, in that it can be defined per level, to then be used by other .json files, its nearly exactly the same usage wise as Entity Metadata, but with a different name, and requiring it to be set in the [Theme Changer](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Level-Theme-Changer)
 

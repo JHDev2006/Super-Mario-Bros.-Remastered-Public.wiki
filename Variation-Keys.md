@@ -79,7 +79,7 @@ Chooses a key, based on the current Level number (Level 1, Level 2, etc)
 Chooses a key, based on the current type of room the player is occupying in a level. (Sub-levels, Bonus Rooms, etc.)
 - Default Value - `"RoomType:Default"`
 
-- Possible Values - `"RoomType:MainRoom"`, `"RoomType:BonusRoom"`, `"RoomType:CoinHeaven"`, `"RoomType:PipeCutscene"`, `"RoomType:TitleScreen"`, `"RoomType:SublevelExit"`
+- Possible Values - `"RoomType:MainRoom"`, `"RoomType:BonusRoom"`, `"RoomType:CoinHeaven"`, `"RoomType:PipeCutscene"`, `"RoomType:TitleScreen"`, `"RoomType:SublevelExit"`, `"RoomType:Special"`
 
 - Example - `"variations": {"RoomType:MainRoom": {"source": "Overworld.png"}, "RoomType:BonusRoom": {"source": "Bonus.png"}}`
 

@@ -106,9 +106,19 @@ Once you've done that, you will then need to set up your configuration options a
 			"You can make them long...",
 			"... just and they'll expand to compensate."
 		]
-	}
+	},
+	"option_descs": {
+	"Config Option 1": "This bit of text",
+	"Config Option 2": "Can be added using option_descs",
+	"Config Option 3": [
+	    "Can be changed if you select",
+	    "A different option in your pack's settings like this"
+	                   ]
+       }
 }
 ```
 Your options and their current values are sorted under the `options` key, where they will determine what options you can choose between. Below that, the `value_keys` key determines what values these options can be in an array of options that you can define.
+
+You can add descriptions to your pack's configuration by using `"option_descs"`, Can be placed either on the top or bottom of a pack's `config.json` file.
 
 Once implemented, you can then use these configuration options as variation keys, such as `config:Config Option 1`. You can read more about how to utilize them [[here|Variation Keys#Config]].

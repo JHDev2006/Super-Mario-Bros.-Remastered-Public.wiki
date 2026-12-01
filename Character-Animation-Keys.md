@@ -94,7 +94,7 @@ Plays in the character selection screen when the character is selected.
 
 ### Grow
 Plays when the character grabs a power-up such as a Super Mushroom, Fire Flower or Superball Flower.
-> Uses NO Context.
+> Uses `Power-Up` Context.
 
 ### Attack
 Plays when the character is throwing a fireball/superball after picking up a Fire/Superball Flower when pressing **Action**.
@@ -156,6 +156,8 @@ Used when stunned by Bowser Jr.'s stomp attack
 ### Shrink
 Used when the player takes damage, and shrinks
 > Fallback: `Grow`
+
+> Uses `Power-Up` Context.
 
 ### PoseDoor
 Plays when the character is in front of the end-of-level castle. Upon reaching the door, the character will freeze in place and let their animation play out in full before continuing to walk into the castle.

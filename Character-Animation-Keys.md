@@ -125,6 +125,8 @@ Aside from the basic animations which most characters have, there are several op
 
 A fallback animation simply determine what animation will play in its place if the animation it is trying to use is not defined. If the fallback isn't present, then it'll use its fallback if possible.
 
+> In the case where you want different sprites to show up depending on if the player is facing the Left side, then use the `Left` animation key at the start of a given animation, an example would be `LeftStarRunJump`.
+
 ### Bump
 Plays when the character bumps their head on a block.
 > Fallback: None. If not present, the player will not play any animation upon hitting a block with their head.

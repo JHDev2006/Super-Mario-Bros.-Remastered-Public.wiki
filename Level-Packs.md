@@ -6,6 +6,16 @@
   <figcaption><i>An example of a completed level pack, "Super Mario Land" Level Pack created by Teteu0904</i></figcaption>
 </div>
 
+# Template
+
+A **Level Pack** template can be found [here](https://github.com/user-attachments/files/36335106/LevelPackTemplate.zip)
+
+For an example of a finished **Level Pack**, check out [Super Mario Land](https://gamebanana.com/mods/678585) by [Teteu0904](https://gamebanana.com/members/4814693)
+
+# icon.png **(REQUIRED!!!)**
+
+The icon used in the campaign menu.
+
 # pack_info.json **(REQUIRED!!!)**
 
 This section will detail everything that can be included inside a `pack_info.json` file.
@@ -52,12 +62,11 @@ Indicates the amount of worlds are in the level pack, can be however long you de
 ## "levels_per_world"
 
 Indicates the amount of levels are in a given world, in order (so the first number listed is for the first world and so on.)
-> Example: "levels_per_world": [4,4,4,4,4,4,4,4]
+> Example: "levels_per_world": [1,2,2,2,2,3,3,4]
 
 ## "world_themes"
 Indicates what icon to use when selecting a world on the level select, uses the [theme](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Level-Theme-Changer#theme) and [time](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Level-Theme-Changer#time) values
-
-An example can be found below
+> An example can be found below
 ```
     "world_themes": [
         ["Overworld", "Day"],
@@ -72,3 +81,70 @@ An example can be found below
 ```
 
 ## "level_icons"
+Indicates what icon to use when selecting a level after selecting a world.
+> An example can be found below
+```
+    "level_icons": [
+			[
+				["day", [0, 0]]
+			],
+			[
+				["day", [0, 2]],
+				["day", [3, 1]]
+			],
+			[
+				["day", [0, 0]],
+				["day", [0, 1]]
+			],
+			[
+				["day", [0, 1]],
+				["day", [0, 5]]
+			],
+			[
+				["night", [0, 1]],
+				["night", [0, 3]]
+			],
+			[
+				["night", [0, 0]],
+				["night", [0, 2]],
+				["night", [1, 1]]
+			],
+			[
+				["night", [0, 3]],
+				["night", [0, 4]],
+				["night", [1, 2]]
+			],
+			[
+				["night", [0, 1]],
+				["night", [0, 3]],
+				["night", [2, 0]],
+				["night", [1, 6]]
+			]
+		],
+```
+## "levels"
+
+Indicates what levels should be used, in order.
+> An example can be found below
+```
+    "levels": [
+        "1-1.lvl",
+        "TwoDashOne.lvl",
+        "Two Dash Two!.lvl",
+        "3-1.lvl",
+        "3-2.lvl",
+        "4-1.lvl",
+        "4-2.lvl",
+        "The 8th level of this pack also called 5-1.lvl",
+        "5-2.lvl",
+        "6-1.lvl",
+        "6-2.lvl",
+        "6-3.lvl",
+        "7-1.lvl",
+        "7-2.lvl",
+        "7-3.lvl",
+        "8-1.lvl",
+        "8-2.lvl",
+        "8-3.lvl",
+        "The final level you can tell because its the last one.lvl"
+    ]

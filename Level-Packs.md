@@ -82,6 +82,12 @@ Indicates what icon to use when selecting a world on the level select, uses the 
 
 ## "level_icons"
 Indicates what icon to use when selecting a level after selecting a world.
+<div align="center">
+<img width="640" height="598" alt="image" src="https://github.com/user-attachments/assets/db1a69cb-76cb-424a-bc2a-069883929336" />
+  <br/>
+  <figcaption><i>An image explaining how level icons work, Created by DawnLR</i></figcaption>
+</div>
+
 > An example can be found below
 ```
     "level_icons": [
